@@ -1,0 +1,13 @@
+{
+  "item.storagewars.host_tablet": "Host Auction Dossier",
+  "item.storagewars.lot_wand": "Warehouse Lot Wand",
+  "item.storagewars.cash_100": "Cash Check ($100)",
+  "item.storagewars.cash_300": "Cash Check ($300)",
+  "item.storagewars.cash_500": "Vault Check ($500)",
+  "key.categories.storagewars": "Storage Wars",
+  "key.storagewars.host_console": "Open Host Console",
+  "key.storagewars.pawn_panel": "Open Bid & Pawn Panel",
+  "key.storagewars.bid_50": "Quick Bid +$50",
+  "key.storagewars.bid_100": "Quick Bid +$100",
+  "key.storagewars.bid_200": "Quick Bid +$200"
+}

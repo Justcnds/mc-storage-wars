@@ -1,0 +1,13 @@
+{
+  "item.storagewars.host_tablet": "主持人拍卖档案板",
+  "item.storagewars.lot_wand": "仓库圈地魔杖",
+  "item.storagewars.cash_100": "现金支票 ($100)",
+  "item.storagewars.cash_300": "现金支票 ($300)",
+  "item.storagewars.cash_500": "金库支票 ($500)",
+  "key.categories.storagewars": "开仓库盲盒",
+  "key.storagewars.host_console": "打开主持档案控制台",
+  "key.storagewars.pawn_panel": "打开竞拍与典当面板",
+  "key.storagewars.bid_50": "快捷加价 +$50",
+  "key.storagewars.bid_100": "快捷加价 +$100",
+  "key.storagewars.bid_200": "快捷加价 +$200"
+}

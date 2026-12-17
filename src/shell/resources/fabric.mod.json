@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "storagewars",
+  "version": "1.0.0",
+  "name": "仓库盲盒拍卖",
+  "description": "主持人主持的仓库盲盒竞拍玩法：前主人无剧透档案室、随机盲盒内饰、典当估值与缩圈大逃杀 PK，自带单人 AI 陪拍。",
+  "authors": [
+    "没钱买面包のcn"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/storagewars/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.storagewars.shell.SwShellMod"
+    ],
+    "client": [
+      "com.storagewars.shell.SwShellMod"
+    ],
+    "modmenu": [
+      "com.storagewars.shell.SwModMenuIntegration"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "fabric-api": "*",
+    "minecraft": "~1.20.4",
+    "java": ">=17"
+  },
+  "suggests": {
+    "cnhub": "*"
+  }
+}
