@@ -2,7 +2,7 @@ import os
 import math
 from PIL import Image, ImageDraw
 
-ROOT = r"e:\cursorProject\mc-storage-wars\src\shell\resources\assets\storagewars\textures"
+ROOT = r"src\shell\resources\assets\storagewars\textures"
 GUI_DIR = os.path.join(ROOT, "gui")
 PORTRAIT_DIR = os.path.join(GUI_DIR, "portraits")
 ITEM_DIR = os.path.join(ROOT, "item")

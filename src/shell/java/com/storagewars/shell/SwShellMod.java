@@ -266,7 +266,7 @@ public class SwShellMod implements ModInitializer, ClientModInitializer {
 
     private static void checkAutoHotReload(net.minecraft.server.MinecraftServer server) {
         if (++autoWatchTicks % 20 != 0) return;
-        File devHot = new File("E:\\cursorProject\\mc-storage-wars\\build\\libs\\mc-storage-wars-hot.jar");
+        File devHot = new File("build\\libs\\mc-storage-wars-hot.jar");
         if (!devHot.isFile()) return;
         long mtime = devHot.lastModified();
         if (lastKnownHotMtime == 0L) {
@@ -321,7 +321,7 @@ public class SwShellMod implements ModInitializer, ClientModInitializer {
         if (existing != null && new File(existing).isFile()) {
             return existing;
         }
-        String devPath = "E:\\cursorProject\\mc-storage-wars\\build\\libs\\mc-storage-wars-hot.jar";
+        String devPath = "build\\libs\\mc-storage-wars-hot.jar";
         if (new File(devPath).isFile()) {
             return devPath;
         }

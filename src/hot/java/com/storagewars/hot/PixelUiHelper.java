@@ -58,7 +58,7 @@ public final class PixelUiHelper {
         if (mc == null || mc.method_1531() == null) return;
 
         String[] roots = {
-                "E:\\cursorProject\\mc-storage-wars\\src\\shell\\resources\\assets\\storagewars\\textures\\gui",
+                "src\\shell\\resources\\assets\\storagewars\\textures\\gui",
                 "config\\mc-storage-wars\\textures\\gui"
         };
         File guiRoot = null;
